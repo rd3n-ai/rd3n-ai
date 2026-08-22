@@ -10,6 +10,14 @@ Everything here came out of paid client work, not tutorials. If a repo is public
 
 ## What I build
 
+### The system I run my own shop on
+
+**[hermes-server-kit](https://github.com/rd3n-ai/hermes-server-kit)** — turn a spare mini PC into a private AI assistant for a machine shop, in one command. Firewall and SSH hardening, an agent you talk to over Telegram, and a git-backed company memory it maintains daily. Plain markdown, no vector database, no lock-in — your drawings and pricing stay on your own hardware.
+
+I built it because my company's knowledge lived in my head. It now runs in a customer's factory too, where the owner uses it for payment tracking, project status, invoices, and drafting replies to email.
+
+
+
 ### CAD, driven by code
 
 **[onshape-api-belt-conveyor](https://github.com/rd3n-ai/onshape-api-belt-conveyor)** — an 82-part belt conveyor modeled entirely through the Onshape REST API, orchestrated by Claude Code. Live public Onshape document plus the real process behind it: what the API does well, where it fights you.
